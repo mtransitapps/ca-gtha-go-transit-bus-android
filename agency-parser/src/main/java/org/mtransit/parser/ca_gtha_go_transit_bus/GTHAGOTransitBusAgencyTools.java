@@ -29,12 +29,6 @@ public class GTHAGOTransitBusAgencyTools extends DefaultAgencyTools {
 		return LANG_EN_FR;
 	}
 
-	@NotNull
-	@Override
-	public Integer getAgencyRouteType() {
-		return MAgency.ROUTE_TYPE_BUS;
-	}
-
 	@Override
 	public boolean defaultRouteIdEnabled() {
 		return true;
@@ -63,14 +57,6 @@ public class GTHAGOTransitBusAgencyTools extends DefaultAgencyTools {
 	@Override
 	public boolean defaultAgencyColorEnabled() {
 		return true;
-	}
-
-	private static final String AGENCY_COLOR = "387C2B"; // GREEN (AGENCY WEB SITE CSS)
-
-	@NotNull
-	@Override
-	public String getAgencyColor() {
-		return AGENCY_COLOR;
 	}
 
 	@Nullable
